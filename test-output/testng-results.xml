@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="13" passed="11" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-08T20:41:41 IST" name="Default suite" finished-at="2025-12-08T20:42:48 IST" duration-ms="66781">
+    <groups>
+    </groups>
+    <test started-at="2025-12-08T20:41:41 IST" name="Default test" finished-at="2025-12-08T20:42:48 IST" duration-ms="66781">
+      <class name="usingTestNG.TaskDemoAutomation">
+        <test-method is-config="true" signature="browserSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:41 IST" name="browserSetup" finished-at="2025-12-08T20:41:43 IST" duration-ms="2167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:43 IST" name="pageUrlSetup" finished-at="2025-12-08T20:41:49 IST" duration-ms="5478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="scrolldown()[pri:-2, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:49 IST" name="scrolldown" finished-at="2025-12-08T20:41:52 IST" duration-ms="3037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scrolldown -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:52 IST" name="pageUrlSetup" finished-at="2025-12-08T20:41:53 IST" duration-ms="1219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="TitleVerification()[pri:-1, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:53 IST" name="TitleVerification" finished-at="2025-12-08T20:41:53 IST" duration-ms="101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TitleVerification -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:53 IST" name="pageUrlSetup" finished-at="2025-12-08T20:41:54 IST" duration-ms="760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="CurrentUrl()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:54 IST" name="CurrentUrl" finished-at="2025-12-08T20:41:54 IST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CurrentUrl -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:54 IST" name="pageUrlSetup" finished-at="2025-12-08T20:41:55 IST" duration-ms="1159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="firstname()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:55 IST" name="firstname" finished-at="2025-12-08T20:41:57 IST" duration-ms="2321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firstname -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:57 IST" name="pageUrlSetup" finished-at="2025-12-08T20:41:58 IST" duration-ms="931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="mouseOver2()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:41:58 IST" name="mouseOver2" finished-at="2025-12-08T20:42:06 IST" duration-ms="7559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mouseOver2 -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:06 IST" name="pageUrlSetup" finished-at="2025-12-08T20:42:07 IST" duration-ms="827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="mouseOver6()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:07 IST" name="mouseOver6" finished-at="2025-12-08T20:42:08 IST" duration-ms="1896" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mouseOver6 -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:08 IST" name="pageUrlSetup" finished-at="2025-12-08T20:42:10 IST" duration-ms="1747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="pageSource()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:10 IST" name="pageSource" finished-at="2025-12-08T20:42:10 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageSource -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:10 IST" name="pageUrlSetup" finished-at="2025-12-08T20:42:12 IST" duration-ms="1171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="radioButton()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:12 IST" name="radioButton" finished-at="2025-12-08T20:42:13 IST" duration-ms="1399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- radioButton -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:13 IST" name="pageUrlSetup" finished-at="2025-12-08T20:42:14 IST" duration-ms="909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="LogoVisibility()[pri:2, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:14 IST" name="LogoVisibility" finished-at="2025-12-08T20:42:14 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LogoVisibility -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:14 IST" name="pageUrlSetup" finished-at="2025-12-08T20:42:16 IST" duration-ms="1591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="bottom()[pri:3, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:16 IST" name="bottom" finished-at="2025-12-08T20:42:19 IST" duration-ms="3045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bottom -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:19 IST" name="pageUrlSetup" finished-at="2025-12-08T20:42:20 IST" duration-ms="1328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="mouseOver()[pri:4, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:20 IST" name="mouseOver" finished-at="2025-12-08T20:42:24 IST" duration-ms="4260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mouseOver -->
+        <test-method is-config="true" signature="pageUrlSetup()[pri:0, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:24 IST" name="pageUrlSetup" finished-at="2025-12-08T20:42:26 IST" duration-ms="1676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageUrlSetup -->
+        <test-method signature="language()[pri:10, instance:usingTestNG.TaskDemoAutomation@bccb269]" started-at="2025-12-08T20:42:26 IST" name="language" finished-at="2025-12-08T20:42:48 IST" duration-ms="21534" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"html/body/div[2]/div[2]/form/div/div[8]/select"}
+  (Session info: chrome=143.0.7499.40)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [850d0765621dbb34bfd4eb3c19980511, findElement {using=xpath, value=html/body/div[2]/div[2]/form/div/div[8]/select}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.40, chrome: {chromedriverVersion: 143.0.7499.40 (c23ff452476d..., userDataDir: C:\Users\Dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51954}, goog:processID: 16700, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51954/devtoo..., se:cdpVersion: 143.0.7499.40, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 850d0765621dbb34bfd4eb3c19980511]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"html/body/div[2]/div[2]/form/div/div[8]/select"}
+  (Session info: chrome=143.0.7499.40)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [850d0765621dbb34bfd4eb3c19980511, findElement {using=xpath, value=html/body/div[2]/div[2]/form/div/div[8]/select}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.40, chrome: {chromedriverVersion: 143.0.7499.40 (c23ff452476d..., userDataDir: C:\Users\Dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51954}, goog:processID: 16700, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51954/devtoo..., se:cdpVersion: 143.0.7499.40, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 850d0765621dbb34bfd4eb3c19980511
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at usingTestNG.TaskDemoAutomation.language(TaskDemoAutomation.java:201)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- language -->
+      </class> <!-- usingTestNG.TaskDemoAutomation -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
